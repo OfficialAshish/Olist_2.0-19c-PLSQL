@@ -1,0 +1,3 @@
+LOG=ctls/logs/logfile.log
+BAD=ctls/bads/badfile.bad
+ERRORS=1000000
